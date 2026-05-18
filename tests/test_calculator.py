@@ -74,7 +74,7 @@ class TestDivide:
         assert divide(10, 2) == 5
 
     def test_divide_with_remainder(self):
-        assert divide(7, 2) == 3
+        assert divide(7, 2) == 3.5
 
     def test_divide_negative_by_positive(self):
         assert divide(-10, 2) == -5
